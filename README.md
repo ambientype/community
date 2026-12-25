@@ -2,65 +2,61 @@
 
 <p align="center">
   <br>
-  <i>思緒的隱形介質。</i>
+  <i>會看整句話選字的 Windows 注音輸入法。</i>
   <br>
   <br>
   <a href="https://ambientype.com">
-    <img src="https://img.shields.io/badge/Website-ambientype.com-black?style=for-the-badge&logo=google-chrome" alt="Website">
+    <img src="https://img.shields.io/badge/Website-ambientype.com-black?style=for-the-badge&logo=google-chrome" alt="官方網站">
   </a>
-  <a href="https://dl.ambientype.com/ambientype_0.4.0_x64-setup.exe">
-    <img src="https://img.shields.io/badge/Download-Latest_Version-0078D4?style=for-the-badge&logo=windows" alt="Download">
+  <a href="https://dl.ambientype.com/ambientype_0.5.0_x64-setup.exe">
+    <img src="https://img.shields.io/badge/Download-v0.5.0_beta-0078D4?style=for-the-badge&logo=windows" alt="下載 0.5.0">
   </a>
 </p>
 
----
+這裡是境流輸入法的官方社群，用來發佈新版本、回報問題和討論。
 
-## 👋 歡迎來到境流社群
+> **注意：** 境流是閉源專案，這裡不會有原始碼。
 
-這裡是 **Ambientype (境流)** 的官方社群中心。
+## 特色
 
-Ambientype 是一款專為 Windows 設計的次世代輸入法，由 **Rust** 語言打造核心，追求極致效能與記憶體安全。我們利用 **Local AI (本地運算)** 提供精準預測，極簡美學讓輸入法如空氣般自然，不打斷您的心流體驗。
+* **看整句選字**：把整句打完再送出，前面選錯的字，有機會在打到後面時自動改過來。你自己選的字不會再被改掉。
+* **輸入建議**：還沒打完就會列出可能的詞。按 Tab 再選，不想用就繼續打字。
+* **支援 Dvorak**：系統鍵盤是 Dvorak 也能直接打注音，不用切回 QWERTY。
+* **標點好打**：頓號「、」和引號「」各有一個鍵，其他符號按 `` ` `` 從清單選。
+* **照習慣調整**：清單可以直排或橫排，也能改大小和顏色；可以選預設中文或英文、用哪一邊的 Shift 切換。
+* **在你的電腦上運算**：語言模型和詞庫都裝在電腦裡，沒有網路也能用，不需要帳號。
 
-> **注意：** Ambientype 為閉源專案 (Closed Source)。本倉庫 (Repository) 專用於社群互動、問題追蹤與版本發布。
+## 下載與安裝
 
-## ⚡ 核心特色
+系統需求：Windows 11，64 位元。
 
-* **Rust 鑄造 (Built with Rust)**：
-    拒絕卡頓。擁有極低的記憶體佔用與毫秒級的響應速度，確保系統穩定不崩潰。
-* **智慧熔斷 (Smart Fuse)**：
-    專為玩家設計。自動偵測遊戲情境與重複按鍵（如 WASD），智慧防誤觸，絕不搶奪視窗焦點。
-* **本地隱私 (Local Intelligence)**：
-    您的數據屬於您。所有的 AI 預測運算皆在本地完成，絕不將按鍵紀錄上傳雲端。
-* **極簡美學 (Japandi Aesthetics)**：
-    引入 Acrylic 毛玻璃特效與動態光暈，打造與 Windows 11 完美融合的視覺體驗。
+1. [下載 0.5.0 安裝檔](https://dl.ambientype.com/ambientype_0.5.0_x64-setup.exe)（86 MB），執行後照畫面安裝。
+2. 把要打字的程式關掉重開。
+3. 按 `Win` + `Space` 切換到境流。
 
-## 🔗 快速連結
+從舊版升級時直接安裝即可，設定和個人詞都會保留。
 
-* **🌐 官方網站**: [ambientype.com](https://ambientype.com)
-* **⬇️ 下載最新版本**: [點此下載 (.exe)](https://dl.ambientype.com/ambientype_0.4.0_x64-setup.exe)
-* **📖 使用文件**: [Wiki 百科](../../wiki) (建置中)
+安裝檔目前沒有數位簽章，Windows 會跳出警告。如果電腦開了「智慧型應用程式控制」，安裝檔會直接被擋下來。每一版的 SHA-256 都列在 [Releases](../../releases)，可以用來核對檔案。
 
-## 🤝 社群互動與支援
+## 連結
 
-我們非常重視您的回饋，請透過以下方式參與：
+* [官方網站](https://ambientype.com)
+* [更新日誌](https://ambientype.com/changelog)
+* [所有版本](../../releases)
 
-### 🐛 回報問題 (Bug Report)
-發現程式崩潰或選字異常？請先查看 [現有的 Issues](../../issues)。如果是新問題，歡迎 [提交 Issue](../../issues/new)。
-* *提交時請附上您的 Windows 版本與發生問題的應用程式名稱。*
+## 回報與討論
 
-### 💡 功能許願 (Feature Request)
-有讓境流變得更好的點子？歡迎到 [Discussions (討論區)](../../discussions/categories/ideas) 分享您的想法。
+* **遇到問題**：先看看[現有的 Issues](../../issues)，沒有的話再[開一個新的](../../issues/new)。請附上境流的版本、Windows 版本，以及發生問題的程式名稱。
+* **想要新功能**：到[討論區](../../discussions/categories/ideas)告訴我們。
+* **使用上的疑問或閒聊**：也歡迎到 [Discussions](../../discussions)。
 
-### 💬 閒聊與討論
-想分享您的設定檔，或是詢問一般使用問題？歡迎加入 [Discussions](../../discussions)。
+## 隱私
 
----
-
-## ⚠️ 隱私聲明
-我們嚴肅看待隱私。Ambientype 不會收集、儲存或上傳您的任何輸入內容。所有的運算邏輯皆在您的電腦本機執行。詳細資訊請參閱我們的 [隱私權政策](https://ambientype.com/privacy)。
+你打的字只在你的電腦上處理，不會上傳。輸入法會在這台電腦上記住你修正過的選字，你可以查看、刪除，或設定成不要記。詳細說明請看[隱私權政策](https://ambientype.com/privacy)。
 
 ---
 
 <p align="center">
-  <sub>© 2026 Ambientype Project. All rights reserved.</sub>
+  <sub>© 2026 Ambientype Project. All rights reserved.</sub><br>
+  <sub>語言模型與詞庫來自<a href="https://github.com/Nanako0129/BopoMola">善解（BopoMola）</a></sub>
 </p>
