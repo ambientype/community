@@ -2,14 +2,17 @@
 
 <p align="center">
   <br>
-  <i>會看整句話選字的 Windows 注音輸入法。</i>
+  <i>會看整句話選字的注音輸入法，有 Windows 版和 Mac 版。</i>
   <br>
   <br>
   <a href="https://ambientype.com">
     <img src="https://img.shields.io/badge/Website-ambientype.com-black?style=for-the-badge&logo=google-chrome" alt="官方網站">
   </a>
   <a href="https://dl.ambientype.com/ambientype_0.5.0_x64-setup.exe">
-    <img src="https://img.shields.io/badge/Download-v0.5.0_beta-0078D4?style=for-the-badge&logo=windows" alt="下載 0.5.0">
+    <img src="https://img.shields.io/badge/Windows-v0.5.0_beta-0078D4?style=for-the-badge&logo=windows" alt="下載 Windows 版 0.5.0">
+  </a>
+  <a href="https://dl.ambientype.com/Ambientype-0.5.0.pkg">
+    <img src="https://img.shields.io/badge/Mac-v0.5.0_beta-555555?style=for-the-badge&logo=apple" alt="下載 Mac 版 0.5.0">
   </a>
 </p>
 
@@ -28,6 +31,8 @@
 
 ## 下載與安裝
 
+### Windows
+
 系統需求：Windows 11，64 位元。
 
 1. [下載 0.5.0 安裝檔](https://dl.ambientype.com/ambientype_0.5.0_x64-setup.exe)（86 MB），執行後照畫面安裝。
@@ -36,7 +41,22 @@
 
 從舊版升級時直接安裝即可，設定和個人詞都會保留。
 
-安裝檔目前沒有數位簽章，Windows 會跳出警告。如果電腦開了「智慧型應用程式控制」，安裝檔會直接被擋下來。每一版的 SHA-256 都列在 [Releases](../../releases)，可以用來核對檔案。
+安裝檔目前沒有數位簽章，Windows 會跳出警告。如果電腦開了「智慧型應用程式控制」，安裝檔會直接被擋下來。
+
+### Mac
+
+系統需求：macOS 14 以上，Apple 晶片（M1 或更新）。
+
+1. [下載 0.5.0 安裝檔](https://dl.ambientype.com/Ambientype-0.5.0.pkg)（112 MB）並打開。安裝檔目前沒有數位簽章，第一次會被 macOS 擋下來：到「系統設定」的「隱私權與安全性」，往下捲，按「強制打開」。
+2. 照畫面安裝，不需要管理員密碼。
+3. 到「系統設定」的「鍵盤」，在「輸入方式」按「編輯…」，再按左下角的「＋」，從「繁體中文」加入「境流輸入法」。清單裡看不到的話，先登出再登入。
+4. 鍵盤配置預設是 Dvorak。如果你用 QWERTY，切換到境流後，從選單列的輸入法選單打開「設定…」來改。
+
+要移除時，先在「輸入方式」刪掉境流，再到 Finder 按 `Shift` + `⌘` + `G`，前往 `~/Library/Input Methods`，刪除 `Ambientype.app`。設定和個人詞會留在 `~/Library/Application Support/ambientype`。
+
+### 核對檔案
+
+每一版的 SHA-256 都列在 [Releases](../../releases)，可以用來核對檔案。
 
 ## 連結
 
@@ -46,7 +66,7 @@
 
 ## 回報與討論
 
-* **遇到問題**：先看看[現有的 Issues](../../issues)，沒有的話再[開一個新的](../../issues/new)。請附上境流的版本、Windows 版本，以及發生問題的程式名稱。
+* **遇到問題**：先看看[現有的 Issues](../../issues)，沒有的話再[開一個新的](../../issues/new)。請附上境流的版本、Windows 或 macOS 的版本，以及發生問題的程式名稱。
 * **想要新功能**：到[討論區](../../discussions/categories/ideas)告訴我們。
 * **使用上的疑問或閒聊**：也歡迎到 [Discussions](../../discussions)。
 
